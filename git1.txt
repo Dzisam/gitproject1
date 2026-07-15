@@ -1,4 +1,7 @@
 Welcome to JOMACS IT SOLUTIONS INC.
 Located in Calgaary, AB, Canada
-With romate offices in Netherlands
-Ghana, Nigeria, Morocco, USA and Italy.
+JOMACS provides service in the following areas
+Web Development
+DevOps Engineering
+Software Development
+Data Science
